@@ -1,0 +1,114 @@
+/* Page body animation */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e4abab;
+
+  /* Page fade-in animation */
+  opacity: 0;
+  animation: pageFadeIn 1.2s ease forwards;
+}
+
+@keyframes pageFadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Box general animation */
+.box {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideFadeIn 1s ease forwards;
+  animation-delay: 0.5s; /* Delay for sequential effect */
+}
+
+/* Notice Card */
+.notice-card {
+  background: #ffffff transparent;
+  border-left: 5px solid #000000;
+  padding: 20px;
+  width: 320px;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgb(0, 0, 0);
+
+  opacity: 0;
+  transform: translateY(25px);
+  animation: slideFadeIn 1s ease forwards;
+  animation-delay: 0.7s; /* Slight delay for notice */
+  transition: transform 0.3s ease;
+}
+
+.notice-card:hover {
+  transform: translateY(-6px);
+}
+
+.notice-card h3 {
+  margin: 0 0 10px;
+  color: #000000;
+}
+
+.notice-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.notice-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  background: #1e4674;
+  color: #000000;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.notice-btn:hover {
+  background: #055fd1;
+}
+
+/* Slide and fade animation */
+@keyframes slideFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Details container */
+.details-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgb(6, 0, 0);
+
+  opacity: 0;
+  transform: translateY(25px);
+  animation: slideFadeIn 1s ease forwards;
+  animation-delay: 0.9s; /* Slight delay for smooth sequence */
+}
+
+.details-container h2 {
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.details-container ul {
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.details-container li {
+  margin-bottom: 8px;
+}
+.wel{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #d3ffad;
+}

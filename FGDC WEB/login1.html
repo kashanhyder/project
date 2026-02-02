@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FGDC | Login</title>
+  <link rel="stylesheet" href="loginstyle.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">LOGO.</div>
+  <ul>
+    <li class="active">Home</li>
+    <li>Blog</li>
+    <li>Services</li>
+    <li>About</li>
+  </ul>
+  <div class="nav-btns">
+    <button class="btn light">Sign In</button>
+    <button class="btn">Sign Up</button>
+  </div>
+</nav>
+
+<!-- LOGIN BOX -->
+<div class="login-box">
+  <p class="small-text">Don't have an account? <span>Sign Up</span></p>
+  <h1>Login</h1>
+
+  <input type="text" id="loginUser" placeholder="Username or Email">
+  <input type="password" id="loginPass" placeholder="Password">
+
+  <button class="login-btn" onclick="loginUser()">Sign In</button>
+
+  <div class="options">
+    <label><input type="checkbox"> Remember Me</label>
+    <a href="#">Forgot password?</a>
+  </div>
+
+  <p id="error"></p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

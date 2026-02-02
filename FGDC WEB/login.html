@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FGDC Web | Login & Signup</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      margin:0;
+    }
+
+    .container{
+      background:#fff;
+      width:350px;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:20px;
+      color:#203a43;
+    }
+
+    input{
+      width:100%;
+      padding:10px;
+      margin:8px 0;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    button{
+      width:100%;
+      padding:10px;
+      background:#203a43;
+      color:#fff;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+      margin-top:10px;
+    }
+
+    button:hover{
+      background:#0f2027;
+    }
+
+    .toggle{
+      text-align:center;
+      margin-top:15px;
+      font-size:14px;
+    }
+
+    .toggle a{
+      color:#203a43;
+      text-decoration:none;
+      font-weight:bold;
+      cursor:pointer;
+    }
+
+    .signup{display:none;}
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Login Form -->
+  <div class="login">
+    <h2>FGDC Login</h2>
+    <input type="text" id="loginUser" placeholder="Gmail">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button onclick="loginUser()">Login</button>
+    <div class="toggle">
+      New here? <a onclick="showSignup()">Create account</a>
+    </div>
+  </div>
+
+  <!-- Signup Form -->
+  <div class="signup">
+    <h2>FGDC Signup</h2>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Signup</button>
+    <div class="toggle">
+      Already have an account? <a onclick="showLogin()">Login</a>
+    </div>
+  </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

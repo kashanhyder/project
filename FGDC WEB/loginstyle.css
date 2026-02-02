@@ -1,0 +1,127 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+  background-size:cover;
+  background-position:center;
+  color:white;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 60px;
+}
+
+.navbar ul{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.navbar li{
+  opacity:.8;
+  cursor:pointer;
+}
+
+.navbar .active{
+  border-bottom:2px solid white;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+.nav-btns .btn{
+  padding:8px 18px;
+  border:none;
+  border-radius:20px;
+  background:white;
+  margin-left:10px;
+  cursor:pointer;
+}
+
+.nav-btns .light{
+  background:rgba(255,255,255,.7);
+}
+
+/* LOGIN BOX */
+.login-box{
+  width:380px;
+  margin:100px auto;
+  padding:35px;
+  border-radius:20px;
+  backdrop-filter:blur(12px);
+  background:rgba(255,255,255,.15);
+  text-align:center;
+}
+
+.login-box h1{
+  margin:20px 0;
+  font-weight:400;
+}
+
+.login-box input{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border:none;
+  border-radius:30px;
+  outline:none;
+  background:rgba(255,255,255,.2);
+  color:white;
+}
+
+.login-box input::placeholder{
+  color:#ddd;
+}
+
+.login-btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background:#eaeaea;
+  color:black;
+  margin-top:15px;
+  cursor:pointer;
+}
+
+.options{
+  display:flex;
+  justify-content:space-between;
+  margin-top:15px;
+  font-size:13px;
+}
+
+.options a{
+  color:white;
+  text-decoration:none;
+}
+
+.small-text{
+  font-size:13px;
+  opacity:.9;
+}
+
+.small-text span{
+  font-weight:bold;
+  cursor:pointer;
+}
+
+#error{
+  color:#ffb3b3;
+  margin-top:10px;
+  font-size:14px;
+}

@@ -1,0 +1,55 @@
+body {
+ margin: 0;
+  font-family: Arial, sans-serif;
+
+  background-image: url("image01.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;   
+}
+
+.form-box {
+  width: 300px;
+  margin: 100px auto;
+  background: white transparent;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+    font-display: block;
+  text-align: center;
+}
+
+label {
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bolder;
+    text-decoration: double;
+    text-align: center;
+  display: block;
+  margin-top: 10px;
+}
+
+input, select { 
+    text-align: center;
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  background-color: gray;
+}
+
+button { 
+    font-family: 'Times New Roman', Times, serif;
+    font-size:large;
+    font-weight: bolder;
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
